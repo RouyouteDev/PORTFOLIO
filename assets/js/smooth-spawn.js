@@ -1,3 +1,5 @@
+console.log("[DEBUG]: smotth-spawn.js executé")
+
 let elt = document.querySelector(".hero-sub")
 let elt2 = document.querySelector(".whoami")
 let elt3 = document.querySelector(".hero-name")

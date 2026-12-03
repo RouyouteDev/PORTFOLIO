@@ -1,3 +1,5 @@
+console.log("[DEBUG]: tilt.js executé")
+
 let etat = 0
 function tiltElt (){
     let elt = document.querySelector('.tilt')
