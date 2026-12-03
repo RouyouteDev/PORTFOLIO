@@ -9,6 +9,7 @@
     --bg-section: rgb(15, 21, 28); 
     --bg-top-section: rgb(20, 27, 36);  
     --bg-body: rgb(10, 14, 19);     
+    --ahover: rgb(0, 255, 119);
 }
 
 *{
@@ -245,5 +246,11 @@ footer {
         .first a {
             color: var(--secondary);
         }
+    }
+}
+nav{
+    a:hover{
+        color: var(--ahover);
+        text-decoration: underline;
     }
 }
