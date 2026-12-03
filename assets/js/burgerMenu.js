@@ -14,6 +14,9 @@ const maListe = document.querySelector('#navbar ul');
 const eltListe = document.querySelectorAll('#navbar ul .listeelt');
 const mainContent = document.querySelector("main")
 const footer = document.querySelector("footer")
+
+const hero1 = document.querySelector(".hero-name")
+const hero2 = document.querySelector(".hero-bas")
 let statuMenu = 0;
 
 if (menuBurger && maListe) {
@@ -22,12 +25,17 @@ if (menuBurger && maListe) {
       statuMenu = 1;
       maListe.style.fontSize = '16px';
       footer.style.bottom ='-35vh'
+      hero1.style.display = "none"
+      hero2.style.display = "none"
       eltListe.forEach(elt => {
         elt.style.width = '140%'
-        elt.style.borderWidth = '1px'
-        elt.style.margin = '5% 10%';
         elt.style.padding = "10px 0"
-        elt.style.borderBottomStyle = 'solid'
+        elt.style.margin = '5% 10%';
+        console.log(elt.textContent)
+        if (elt.textContent != "$ ls pages/"){
+          elt.style.borderBottomStyle = 'solid'
+        }
+        elt.style.borderWidth = '1px'
       });
       menuBurger.innerHTML = svgClose;
       mainContent.className = 'navactive';
@@ -36,6 +44,8 @@ if (menuBurger && maListe) {
       footer.style.bottom ='0vh'
       maListe.style.fontSize = '0';
       maListe.style.padding = '0'; 
+      hero1.style.display = "block"
+      hero2.style.display = "flex"
       eltListe.forEach(elt => {
         elt.style.margin = '0 0';
         elt.style.padding = "0 0"

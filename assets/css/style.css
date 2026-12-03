@@ -44,7 +44,6 @@ header {
 
 nav {
     ul {
-        transition: 0.5s;
         list-style: none;
         
         #actif {
@@ -130,7 +129,14 @@ body {
                     color: var(--bg-top-section);
                 }
             }
+
         }
+    }
+}
+#actions-list{
+    li:hover {
+        transition: 0.5s ease;
+        box-shadow: 6px 6px 5px rgb(39, 41, 3);
     }
 }
 .eltmargin {
