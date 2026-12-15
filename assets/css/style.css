@@ -156,6 +156,7 @@ body {
         border-style: solid;
         border-radius: 5px;
         border-width: 2px;
+        color: white;
         border-color: rgb(26, 35, 44);
         background-color: var(--bg-top-section);
     }
@@ -253,4 +254,23 @@ nav{
         color: var(--ahover);
         text-decoration: underline;
     }
+}
+
+#email.form-input-invalid, #name.form-input-invalid, #message.form-input-invalid{
+    border-bottom-style: solid;
+    border-bottom-color: red;
+}
+
+#email.form-input-valid, #name.form-input-valid, #message.form-input-valid{
+    border-bottom-style: solid;
+    border-bottom-color: rgb(21, 255, 0);
+}
+
+.msg{
+    font-size: 0.5rem;
+}
+
+li.eltmargin a:hover{
+    text-decoration: underline;
+    text-transform: uppercase;
 }

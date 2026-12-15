@@ -56,14 +56,17 @@
             <form>
                 <fieldset class="form-fieldset-contact">
                     <legend>Formulaire de contact</legend>
-                    <label for="name">nom :</label>
+                    <label for="name">Nom :</label>
                     <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                    <p class="msg-name msg"></p>
 
-                    <label for="email">email :</label>
+                    <label for="email">Email :</label>
                     <input type="email" id="email" name="email" placeholder="email@example.com" required>
+                    <p class="msg-email msg"></p>
 
-                    <label for="message">message :</label>
+                    <label for="message">Message :</label>
                     <textarea id="message" name="message" rows="7" placeholder="Votre message" required></textarea>
+                    <p class="msg-message msg"></p>
 
                     <button id="btn-submit-form" type="submit">./envoyer.sh</button>
                 </fieldset>
@@ -81,7 +84,7 @@
                 <li class="yellow-colored">lieu</li>
                 <li class="eltmargin">France: Oise [60] et Amiens [80]</li>
                 <li class="yellow-colored">[LINKEDIN]</li>
-                <li class="eltmargin"><a>PAS ENCORE FAIT</a></li>
+                <li class="eltmargin"><a href="https://www.linkedin.com/in/wyatt-grenier" target="_blank">in/wyatt-grenier</a></li>
             </ul>
         </section>
     </main>
@@ -93,5 +96,6 @@
     </footer>
     <script src='./assets/js/typingtext_v2.js'></script>
     <script src="./assets/js/bgmenu_v2.js"></script>
+    <script src="./assets/js/form.js"></script>
 </body>
 </html>
