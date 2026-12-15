@@ -22,7 +22,8 @@ const hero2 = document.querySelector(".hero-bas")
 let statuMenu = 0;
 
 if (menuBurger && maListe) {
-  menuBurger.addEventListener('click', () => {
+  menuBurger.addEventListener('click', (event) => {
+    console.log(event)
     if (statuMenu == 0) {
       statuMenu = 1;
       maListe.style.fontSize = '16px';
