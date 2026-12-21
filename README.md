@@ -43,9 +43,10 @@ Le site reprend l'univers d'un terminal : prompts `$ cd ~/parcours`, fenêtre av
  
 ## À venir
  
+- [x] Verification des champs du formulaire de contact
 - [ ] Formulaire de contact fonctionnel (en attente d'un back-end)
-- [ ] Lien LinkedIn
-- [ ] Nouveaux projets
+- [x] Lien LinkedIn
+- [x] Nouveaux projets
 
 
 ## Contact
