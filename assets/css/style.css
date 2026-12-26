@@ -29,19 +29,6 @@ strong{
 .yellow-colored{
     color: var(--secondary);
 }
-header {
-    border-bottom: 2px solid;
-    border-color: rgb(26, 35, 44);
-    
-    p {
-        font-size: 20px;
-        font-style: italic;
-    }
-    
-    svg#burgerMenu {
-        fill: rgb(230, 217, 74);
-    }
-}
 
 nav {
     ul {
